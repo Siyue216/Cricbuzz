@@ -21,7 +21,7 @@ Streams live match data from the Cricbuzz API, persists structured records in SQ
 
 | Home Dashboard | Live Matches | ICC Rankings | SQL Analytics |
 |---|---|---|---|
-| ![Home](https://via.placeholder.com/200x120/0f2027/f7971e?text=Home) | ![Live](https://via.placeholder.com/200x120/141b2d/ff5252?text=Live) | ![Stats](https://via.placeholder.com/200x120/1a2236/ffd200?text=Stats) | ![SQL](https://via.placeholder.com/200x120/0d1117/79c0ff?text=SQL) |
+| ![Home](utils/img/home.png) | ![Live](utils/img/live.png) | ![Stats](utils/img/ICC.png) | ![SQL](utils/img/sql.png) |
 
 ---
 
