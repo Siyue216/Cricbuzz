@@ -11,7 +11,7 @@
 **A production-grade, multi-page cricket analytics dashboard** built with Python and Streamlit.  
 Streams live match data from the Cricbuzz API, persists structured records in SQLite, and delivers interactive SQL-driven insights through a premium dark-themed UI.
 
-[📺 Live Demo](#) &nbsp;·&nbsp; [📖 Documentation](#-project-structure) &nbsp;·&nbsp; [🐛 Report a Bug](https://github.com/yourusername/cricbuzz-livestats/issues)
+[📺 Live Demo](https://cricbuzz-01.streamlit.app/) &nbsp;·&nbsp; [📖 Documentation](#-project-structure) &nbsp;·&nbsp; [🐛 Report a Bug](https://github.com/Siyue216/Cricbuzz/issues)
 
 </div>
 
@@ -116,8 +116,8 @@ performances (performance_id, match_id, player_id, innings,
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/cricbuzz-livestats.git
-cd cricbuzz-livestats
+git clone https://github.com/Siyue216/Cricbuzz.git
+cd Cricbuzz
 ```
 
 ### 2. Create a Virtual Environment
@@ -245,9 +245,9 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ## 👤 Author
 
-**Your Name**  
-[![GitHub](https://img.shields.io/badge/GitHub-yourusername-181717?style=flat&logo=github)](https://github.com/yourusername)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-yourprofile-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/yourprofile)
+**Anurag Wazarkar**  
+[![GitHub](https://img.shields.io/badge/GitHub-Siyue216-181717?style=flat&logo=github)](https://github.com/Siyue216)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/anurag-wazarkar/)
 
 ---
 
